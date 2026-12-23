@@ -1,6 +1,6 @@
 {
   "better-auth": 1,
-  "oauth-2.0": 1,
+  "oauth-20": 1,
   "callytics": 1,
   "calcom": 3,
   "nextjs": 4,
@@ -8,6 +8,10 @@
   "turborepo": 1,
   "sentry": 1,
   "vercel": 2,
+  "ai": 1,
+  "coding-agents": 1,
+  "developer-experience": 1,
+  "haiku": 1,
   "oom": 1,
   "performance": 1,
   "build-time": 1,

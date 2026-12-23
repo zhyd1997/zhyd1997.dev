@@ -6,10 +6,7 @@ draft: false
 summary: 'A few thoughts on cloud agents, disposable development environments, coding from my phone, and conversations I would rather keep. Told through prose and haiku.'
 ---
 
-export const haiku =
-  'my-10 border-l-2 border-gray-300 py-1 pl-5 not-italic font-normal leading-8 tracking-wide text-gray-600 dark:border-gray-600 dark:text-gray-300'
-
-export const haikuLine = 'm-0 before:content-none after:content-none'
+<div className="haibun">
 
 ## In the Cloud
 
@@ -21,13 +18,9 @@ I start a task, go about my day, and occasionally come back to a pull request.
 
 Sometimes several.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    Winter clouds —<br />
-    somewhere above me
-    <br />a build is running.
-  </p>
-</blockquote>
+> Winter clouds —<br />
+> somewhere above me<br />
+> a build is running.
 
 ## A Few Things in `/tmp`
 
@@ -35,15 +28,9 @@ Codex occasionally leaves a few files in `/tmp`.
 
 I find that oddly human.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    Codex has left
-    <br />
-    a few things in `/tmp`.
-    <br />
-    So have I.
-  </p>
-</blockquote>
+> Codex has left<br />
+> a few things in `/tmp`.<br />
+> So have I.
 
 ## A Temporary Home
 
@@ -51,14 +38,9 @@ Running coding agents in Daytona and GitHub Codespaces is also quite pleasant.
 
 For Codex, signing in with a ChatGPT device code is usually enough for me.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    A borrowed machine,
-    <br />
-    a handful of digits —<br />
-    home again.
-  </p>
-</blockquote>
+> A borrowed machine,<br />
+> a handful of digits —<br />
+> home again.
 
 ## In My Pocket
 
@@ -70,14 +52,9 @@ Starting tasks, reviewing diffs, leaving comments, requesting changes, merging p
 
 All with a thumb.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    December morning —<br />
-    my thumb covers
-    <br />
-    the line that broke the build.
-  </p>
-</blockquote>
+> December morning —<br />
+> my thumb covers<br />
+> the line that broke the build.
 
 ## A Conversation Lost
 
@@ -91,14 +68,9 @@ When I opened Codex, the conversation I'd had with GPT in Orca was nowhere to be
 
 That was a little disappointing.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    Back in Codex —<br />
-    I type “as we discussed”
-    <br />
-    and delete it.
-  </p>
-</blockquote>
+> Back in Codex —<br />
+> I type “as we discussed”<br />
+> and delete it.
 
 ## By Name
 
@@ -110,15 +82,9 @@ Sometimes I want Claude to review a pull request. Sometimes I want Codex to impl
 
 I still enjoy choosing whom to ask.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    A room full of minds.
-    <br />
-    I call one
-    <br />
-    by name.
-  </p>
-</blockquote>
+> A room full of minds.<br />
+> I call one<br />
+> by name.
 
 ## Christmas Eve
 
@@ -126,13 +92,37 @@ There are still a few open issues, a handful of unfinished pull requests, and pr
 
 They can wait.
 
-<blockquote className={haiku}>
-  <p className={haikuLine}>
-    Christmas Eve —<br />
-    I close my laptop.
-    <br />
-    The cloud stays awake.
-  </p>
-</blockquote>
+> Christmas Eve —<br />
+> I close my laptop.<br />
+> The cloud stays awake.
 
 Merry Christmas and Happy New Year.
+
+</div>
+
+<style>{`
+  .haibun blockquote {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-left-width: 2px;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    padding-left: 1.25rem;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 2rem;
+    color: rgb(75 85 99);
+  }
+  .dark .haibun blockquote {
+    color: rgb(209 213 219);
+    border-left-color: rgb(75 85 99);
+  }
+  .haibun blockquote p {
+    margin: 0;
+  }
+  .haibun blockquote p::before,
+  .haibun blockquote p::after {
+    content: none;
+  }
+`}</style>
